@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleNest - Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Website header -->
+    <header>
+        <h1>StyleNest</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero section -->
+        <section class="hero" id="home">
+            <div>
+                <h2>Find Your Everyday Style</h2>
+                <p>Discover clothes and accessories you will love.</p>
+                <a class="button" href="#products">Shop Now</a>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="section" id="categories">
+            <h2>Shop by Category</h2>
+            <div class="category-list">
+                <article class="category">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Women's clothing">
+                    <h3>Women</h3>
+                </article>
+                <article class="category">
+                    <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=600&q=80" alt="Men's clothing">
+                    <h3>Men</h3>
+                </article>
+                <article class="category">
+                    <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=600&q=80" alt="Shoes and accessories">
+                    <h3>Accessories</h3>
+                </article>
+            </div>
+        </section>
+
+        <!-- Product section -->
+        <section class="section" id="products">
+            <h2>Popular Products</h2>
+            <div class="product-layout">
+
+                <!-- Simple filter sidebar (display only) -->
+                <aside class="filters">
+                    <h3>Filters</h3>
+                    <h4>Category</h4>
+                    <label><input type="checkbox"> Clothing</label>
+                    <label><input type="checkbox"> Shoes</label>
+                    <label><input type="checkbox"> Bags</label>
+
+                    <h4>Price</h4>
+                    <label><input type="checkbox"> Under ₹1,000</label>
+                    <label><input type="checkbox"> ₹1,000 - ₹3,000</label>
+                    <label><input type="checkbox"> Above ₹3,000</label>
+                </aside>
+
+                <div class="products">
+                    <article class="product">
+                        <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=600&q=80" alt="Casual shirt">
+                        <h3>Casual Shirt</h3>
+                        <p>₹1,299</p>
+                        <button type="button">Add to Cart</button>
+                    </article>
+                    <article class="product">
+                        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=80" alt="Blue jeans">
+                        <h3>Blue Jeans</h3>
+                        <p>₹1,899</p>
+                        <button type="button">Add to Cart</button>
+                    </article>
+                    <article class="product">
+                        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80" alt="Women's shoes">
+                        <h3>Women's Shoes</h3>
+                        <p>₹2,499</p>
+                        <button type="button">Add to Cart</button>
+                    </article>
+                    <article class="product">
+                        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=600&q=80" alt="Fashion outfit">
+                        <h3>Fashion Outfit</h3>
+                        <p>₹2,799</p>
+                        <button type="button">Add to Cart</button>
+                    </article>
+                    <article class="product">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Wrist watch">
+                        <h3>Wrist Watch</h3>
+                        <p>₹999</p>
+                        <button type="button">Add to Cart</button>
+                    </article>
+                    <article class="product">
+                        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=600&q=80" alt="Handbag">
+                        <h3>Handbag</h3>
+                        <p>₹1,599</p>
+                        <button type="button">Add to Cart</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer reviews -->
+        <section class="section reviews">
+            <h2>What Our Customers Say</h2>
+            <div class="review-list">
+                <article>
+                    <p>"Good quality products and fast delivery."</p>
+                    <h3>- Priya</h3>
+                </article>
+                <article>
+                    <p>"I liked the collection. Shopping was easy."</p>
+                    <h3>- Arjun</h3>
+                </article>
+                <article>
+                    <p>"Affordable prices and great styles."</p>
+                    <h3>- Meera</h3>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact form -->
+        <section class="section contact" id="contact">
+            <h2>Contact Us</h2>
+            <form>
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" placeholder="Write your message"></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Website footer -->
+    <footer>
+        <p>© 2026 StyleNest. All Rights Reserved.</p>
+        <p>Email: support@stylenest.example</p>
+    </footer>
+
+</body>
+</html>
